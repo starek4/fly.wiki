@@ -8,4 +8,8 @@ Here you can find lots of useful information.
 * Fedora
 * SUSE
 
+#### Setting up developer environment
+* Windows
+* Unix / Linux
+
 About this project.
