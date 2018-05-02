@@ -1,5 +1,5 @@
 Welcome!
 
-For install instructions for fly clients read README file at root of the repository.
+For install instructions for fly clients just read README file.
 
 If you want to host fly on your own server, read "this":https://github.com/starek4/fly/wiki/How-to-host-fly-server-on-your-own-machine tutorial.
