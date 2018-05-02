@@ -10,7 +10,6 @@ Download actual source code from the master branch or fork this repo and get it 
 1. Change property **ConnectionString** in class **fly/web/DatabaseController/DbConnectionString.cs** to target your MySQL server.
 2. Change property **Path** in class **fly/client/FlyClientApi/BaseUrl.cs** to string: **[ip_or_hostname_of_your_linux_machine]/api/**.
 3. Change property **TimeBetweenQuery** in class **fly/client/FlyClientApi/QueryTimer.cs** to reduce load for your server. This property means how often are clients sending their queries. Recommend value is 5 < value < 60.
-4. 
 
 ### Build and deploy
 1. Build release version of **FlyWeb** project and deploy it to your Linux machine. Use your favourite web server app and redirect it to fly app (for webserver Caddy you can use following tutorial: https://jerrybian.github.io/2017/04/aspnet-core-caddy-mysql-ubuntu.html).
