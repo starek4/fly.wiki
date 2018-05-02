@@ -8,7 +8,7 @@
 Download actual source code from the master branch or fork this repo and get it locally on your build device.
 ### Code changes
 1. Change property **ConnectionString** in class **fly/web/DatabaseController/DbConnectionString.cs** to target your MySQL server.
-2. Change property **Path** in class **fly/client/FlyClientApi/BaseUrl.cs** to string: **[ip_or_hostname_of_your_linux_machhine]/api/**.
+2. Change property **Path** in class **fly/client/FlyClientApi/BaseUrl.cs** to string: **[ip_or_hostname_of_your_linux_machine]/api/**.
 3. Change property **TimeBetweenQuery** in class **fly/client/FlyClientApi/QueryTimer.cs** to set load for your server. This property means how often are clients sending their queries. Recommend value is 5 < value < 60.
 
 ### Build and deploy
