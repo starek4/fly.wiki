@@ -18,4 +18,4 @@ Download actual source code from the master branch or fork this repo and get it 
     * If you want to create an installer for Linux/Mac client, just use **make** in FlyUnix folder.
 
 ### When and how I need to create database schema?
-Entity framework should do this work for you if you set connection string to empty database.
+Entity framework should do this work for you when you run webpage for the first time.
